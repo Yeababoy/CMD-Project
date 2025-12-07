@@ -1,0 +1,51 @@
+The type of the file system is NTFS.
+
+WARNING!  /F parameter not specified.
+Running CHKDSK in read-only mode.
+
+Stage 1: Examining basic file system structure ...
+Progress: 0 of 308736 done; Stage:  0%; Total:  0%; ETA:   0:14:52    Progress: 49409 of 308736 done; Stage: 16%; Total:  5%; ETA:   0:14:01 .  Progress: 90540 of 308736 done; Stage: 29%; Total: 10%; ETA:   0:13:18 .. Progress: 150273 of 308736 done; Stage: 48%; Total: 17%; ETA:   0:00:07 ...Progress: 267265 of 308736 done; Stage: 86%; Total: 30%; ETA:   0:00:04    Progress: 308736 of 308736 done; Stage: 100%; Total: 35%; ETA:   0:00:04 .                                                                                                                                                                                  308736 file records processed.                                                        
+File verification completed.
+ Phase duration (File record verification): 2.20 seconds.
+Progress: 6019 of 6019 done; Stage: 100%; Total: 25%; ETA:   0:00:04 ..                                                                                                                                                                                 6019 large file records processed.                                   
+ Phase duration (Orphan file record recovery): 0.00 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 25%; ETA:   0:00:04 ...                                                                                                                                                                                0 bad file records processed.                                     
+ Phase duration (Bad file record checking): 0.03 milliseconds.
+
+Stage 2: Examining file name linkage ...
+Progress: 37696 of 419582 done; Stage:  8%; Total: 28%; ETA:   0:00:06    Progress: 117978 of 419582 done; Stage: 28%; Total: 35%; ETA:   0:00:06 .  Progress: 6620 of 6620 done; Stage: 100%; Total: 51%; ETA:   0:00:04 ..                                                                                                                                                                                 6620 reparse records processed.                                      
+Progress: 308757 of 419582 done; Stage: 73%; Total: 51%; ETA:   0:00:04 ...Progress: 314624 of 419582 done; Stage: 74%; Total: 57%; ETA:   0:00:03    Progress: 320887 of 419582 done; Stage: 76%; Total: 59%; ETA:   0:00:03 .  Progress: 326321 of 419582 done; Stage: 77%; Total: 60%; ETA:   0:00:03 .. Progress: 332607 of 419582 done; Stage: 79%; Total: 66%; ETA:   0:00:03 ...Progress: 339187 of 419582 done; Stage: 80%; Total: 69%; ETA:   0:00:03    Progress: 344390 of 419582 done; Stage: 82%; Total: 72%; ETA:   0:00:03 .  Progress: 351278 of 419582 done; Stage: 83%; Total: 73%; ETA:   0:00:03 .. Progress: 359002 of 419582 done; Stage: 85%; Total: 76%; ETA:   0:00:03 ...Progress: 419582 of 419582 done; Stage: 100%; Total: 77%; ETA:   0:00:03                                                                                                                                                                                    419582 index entries processed.                                                       
+Index verification completed.
+ Phase duration (Index verification): 5.45 seconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 77%; ETA:   0:00:03 .                                                                                                                                                                                  0 unindexed files scanned.                                        
+ Phase duration (Orphan reconnection): 238.90 milliseconds.
+Progress: 0 of 0 done; Stage: 99%; Total: 77%; ETA:   0:00:03 ..                                                                                                                                                                                 0 unindexed files recovered to lost and found.                    
+ Phase duration (Orphan recovery to lost and found): 0.03 milliseconds.
+Progress: 6620 of 6620 done; Stage: 100%; Total: 77%; ETA:   0:00:03 ...                                                                                                                                                                                6620 reparse records processed.                                      
+ Phase duration (Reparse point and Object ID verification): 14.18 milliseconds.
+
+Stage 3: Examining security descriptors ...
+Security descriptor verification completed.
+ Phase duration (Security descriptor verification): 30.40 milliseconds.
+Progress: 6 of 6 done; Stage: 100%; Total: 99%; ETA:   0:00:00                                                                                                                                                                                    55424 data files processed.                                           
+ Phase duration (Data attribute verification): 0.05 milliseconds.
+CHKDSK is verifying Usn Journal...
+Progress: 0 of 4441 done; Stage:  0%; Total: 99%; ETA:   0:00:00 .  Progress: 4441 of 4441 done; Stage: 100%; Total: 97%; ETA:   0:00:00 ..                                                                                                                                                                                 36387016 USN bytes processed.                                                           
+Usn Journal verification completed.
+ Phase duration (USN journal verification): 119.57 milliseconds.
+
+Windows has scanned the file system and found no problems.
+No further action is required.
+
+  19799246 KB total disk space.
+  17920260 KB in 115520 files.
+    105532 KB in 55425 indexes.
+         0 KB in bad sectors.
+    378694 KB in use by the system.
+     29040 KB occupied by the log file.
+   1394760 KB available on disk.
+
+      4096 bytes in each allocation unit.
+   4949811 total allocation units on disk.
+    348690 allocation units available on disk.
+Total duration: 8.06 seconds (8064 ms).

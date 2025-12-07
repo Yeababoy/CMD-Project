@@ -1,0 +1,1 @@
+Dari Analisis saya menggunakan Metode 'tasklist' apps yang bernama 'SearchApp.exe' memakan ram paling banyak yaitu '275,076 Kilobytes'

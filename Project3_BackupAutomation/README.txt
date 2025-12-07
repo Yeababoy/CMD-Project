@@ -1,0 +1,1 @@
+Menggunakan Backup.bat harus mengubah tujuan folder nya dulu "%USERPROFILE%\Desktop\myfiles\*.docx"

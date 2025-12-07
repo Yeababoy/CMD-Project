@@ -1,0 +1,7 @@
+
+Tracing route to google.com [216.239.38.120]
+over a maximum of 30 hops:
+
+  1    44 ms    45 ms    44 ms  any-in-2678.1e100.net [216.239.38.120] 
+
+Trace complete.
